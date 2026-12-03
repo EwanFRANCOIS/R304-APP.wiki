@@ -1,6 +1,6 @@
 # Visiteur
 
-Classes qui permettent d’agir en tant qu’acteur extérieur pour effectuer une action spécifique sur un ensemble de classes sans modifier leur code.
+Un Visiteur est un design pattern qui est implemente comme une classe. Il permet d’agir en tant qu’acteur extérieur pour effectuer une action spécifique sur un ensemble de classes sans modifier leur code.
 
 ## Problème auquel répond ce modèle de conception :
 
