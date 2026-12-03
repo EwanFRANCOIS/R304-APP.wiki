@@ -25,9 +25,9 @@ Enfin, un singleton apporte de lourds problèmes vis-à-vis des tests comme indi
 ```mermaid
 classDiagram
     class Singleton {
-        -Singleton instance$
+        -Singleton instance
         -Singleton()
-        +getInstance()$ Singleton
+        +getInstance() Singleton
     }
 
     class Client
