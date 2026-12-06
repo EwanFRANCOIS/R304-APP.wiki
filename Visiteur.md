@@ -16,7 +16,7 @@ En revanche, le principal inconvénient du visiteur réside dans le fait qu’il
 
 ## Structure
 
-![Structure du Visiteur](../images/Visiteur3.png)
+![Structure du Visiteur](https://github.com/EwanFRANCOIS/R304-APP/blob/main/images/Visiteur3.png)
 
 ## Implementation
 
