@@ -16,7 +16,7 @@ En revanche, le principal inconvénient du visiteur réside dans le fait qu’il
 
 ## Structure
 
-![Diagramme de structure du Visiteur](https://docs.google.com/drawings/u/0/d/1Yw7vlBMDTqYpdR5HuCZ6m_cUe9ObxZEef_rK2MBS37SzlBRYfocuuKUooQuFFM_8QafngGSGUdp1NZVRTAqdSdxYqq1AzDhjsTBxGCB35dKma8u8kXxiwQ/image?w=361&h=358&rev=1&drawingRevisionAccessToken=N7wAJRGz8dbVVw&ac=1&fmt=svg&parent=1VLUEnxm1ME2IbvFcW3kEMZzYOuCOa97xzYcjRL7rINA)
+![Structure du Visiteur](./image/visiteur.png)
 
 ## Implementation
 
