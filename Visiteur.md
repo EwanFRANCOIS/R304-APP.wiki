@@ -22,6 +22,7 @@ En revanche, le principal inconvénient du visiteur réside dans le fait qu’il
 
 Le Visiteur est une classe qui doit suivre un certain rôle tout en appelant de multiples classes. De ce fait, on instancie la classe avec une méthode pour chaque classe qu’elle doit affecter.
 
+Voici un exemple de classes que le Visiteur a généralement instancié dans sa classe :
 ```java
 public class Visitor {
 
@@ -31,7 +32,7 @@ public class Visitor {
 
 }
 ```
-
+Pour que le visiteur soit assuré d'effectuer la bonne méthode pour la bonne classe, les classes qui peuvent accepter les visiteurs doivent elles aussi s'assurer d'avoir une méthode accept(Visitor) présentées comme ci dessous :
 ```java
 public class Class {
 
@@ -39,6 +40,7 @@ public class Class {
 
 }
 ```
+De cette manière, même lorsque que l'on cherche à boucler dans les objets instanciés afin que le Visiteur puisse faire son travail, il est redirigé vers la bonne porte d'entrée.
 
 ## Sources :
 - [Gamma, Helm, Johnson, Vlissides. Design Patterns, Catalogue des modèles de conception réutilisables](https://sl1nk.com/deociw9)
